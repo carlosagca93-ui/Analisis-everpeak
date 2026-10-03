@@ -2,7 +2,7 @@
 
 Este repositorio contiene el análisis realizado durante el Sprint 6 del caso EverPeak–SilverBasket.
 
-El dataset `everpeak_retail` incluye 2,000 órdenes de clientes con valores faltantes, sentinels, outliers y problemas de calidad diseñados para simular datos reales del retail. :contentReference[oaicite:2]{index=2}
+El dataset `everpeak_retail` incluye 2,000 órdenes de clientes con valores faltantes, sentinels, outliers y problemas de calidad diseñados para simular datos reales del retail. 
 
 ## 📂 Contenido del repositorio
 
@@ -13,12 +13,15 @@ El dataset `everpeak_retail` incluye 2,000 órdenes de clientes con valores falt
 
 Haz clic en el siguiente botón:
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](URL_DEL_NOTEBOOK_EN_GITHUB)
+https://colab.research.google.com/github/USUARIO/REPO/blob/main/RUTA/notebook.ipynb
 
 O:
 
 1. Abre el archivo `.ipynb` en GitHub
 2. Haz clic en **Open in Colab**
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USUARIO/REPO/blob/main/RUTA/notebook.ipynb
+)
 
 ## 📘 Cómo reproducir el análisis
 
